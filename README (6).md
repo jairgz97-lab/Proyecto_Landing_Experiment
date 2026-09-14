@@ -1,4 +1,4 @@
-# 🧪 Experimento A/B: Optimización de Landing Page
+# 🧪 Experimento A/B: Optimización de Conversión en Landing Page
 
 Análisis estadístico de un experimento A/B realizado sobre dos versiones de una página de inicio (Landing A vs Landing B), con el objetivo de identificar qué variante genera mejor desempeño comercial y respaldar una decisión de negocio basada en datos.
 
